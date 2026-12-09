@@ -56,7 +56,7 @@
       <source media="(max-width: 580px) and (prefers-color-scheme: light)" srcset="assets/terminal-profile/activity-flight-mobile-light.gif">
       <source media="(max-width: 580px)" srcset="assets/terminal-profile/activity-flight-mobile-dark.gif">
       <source media="(prefers-color-scheme: light)" srcset="assets/terminal-profile/activity-flight-light.gif">
-      <img src="assets/terminal-profile/activity-flight-dark.gif" width="100%" alt="GitHub contribution calendar through Nov 25, 2026. 1,372 contributions across 74 active days. Longest streak 19 days. A spacecraft travels along the calendar with an animated exhaust trail. Select the card to open the full-size animation.">
+      <img src="assets/terminal-profile/activity-flight-dark.gif" width="100%" alt="GitHub contribution calendar through Dec 9, 2026. 1,416 contributions across 85 active days. Longest streak 19 days. A spacecraft travels along the calendar with an animated exhaust trail. Select the card to open the full-size animation.">
     </picture>
   </a>
   <!-- end contribution calendar -->
